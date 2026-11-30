@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - 10KM des Champs-Élysées 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-banner">
+            <span>Dimanche 7 Février 2027 — Avenue des Champs-Élysées, Paris</span>
+            <a href="inscription.html" class="banner-link">Dossards ouverts</a>
+        </div>
+        <nav>
+            <a href="index.html" class="logo-box">
+                <img src="images/logo-10km.png" alt="Logo 10KM des Champs-Élysées" class="nav-logo">
+                <span class="brand-meta">
+                    <span class="logo-text">10KM <span>CHAMPS-ÉLYSÉES</span></span>
+                    <span class="nav-slogan">Venez courir sur la plus belle avenue du monde</span>
+                </span>
+            </a>
+            <ul>
+                <li><a href="index.html">Présentation</a></li>
+                <li><a href="evenement.html">La Course</a></li>
+                <li><a href="programme.html">Programme & Parcours</a></li>
+                <li><a href="infos-pratiques.html">Infos Pratiques</a></li>
+                <li><a href="inscription.html" class="nav-cta active">S'inscrire</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero-small">
+            <div class="hero-content">
+                <span class="badge-date">BILLETTERIE OFFICIELLE 2027</span>
+                <h1>Inscription au 10KM des Champs-Élysées</h1>
+                <p class="slogan">« Venez courir sur la plus belle avenue du monde » — Dimanche 7 Février 2027</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="grid-3" style="margin-bottom: 3rem;">
+                <div class="price-card border-blue">
+                    <span class="tag tag-blue">Tarif Étudiant</span>
+                    <h3>22 €</h3>
+                    <p>Réservé aux étudiants sur présentation d'un justificatif de scolarité 2026-2027.</p>
+                    <ul>
+                        <li>Dossard chronométré par puce</li>
+                        <li>T-shirt technique officiel</li>
+                        <li>Médaille Finisher 2027</li>
+                    </ul>
+                </div>
+
+                <div class="price-card featured border-orange">
+                    <span class="tag tag-orange">Dossard Grand Public</span>
+                    <h3>34 €</h3>
+                    <p>Tarif standard individuel ou Challenge Entreprises / Clubs.</p>
+                    <ul>
+                        <li>Dossard chronométré par puce</li>
+                        <li>T-shirt technique officiel</li>
+                        <li>Médaille Finisher & ravitaillements</li>
+                    </ul>
+                </div>
+
+                <div class="price-card border-red">
+                    <span class="tag tag-red">Dossard Solidaire</span>
+                    <h3>45 €</h3>
+                    <p>Dont 15 € reversés directement à une association sportive partenaire.</p>
+                    <ul>
+                        <li>Tous les avantages coureur</li>
+                        <li>Sas prioritaire au choix</li>
+                        <li>Reçu fiscal & badge solidaire</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="form-container">
+                <h2>Formulaire d'inscription coureur</h2>
+                <p class="form-subtitle">Remplissez vos informations ci-dessous pour réserver votre dossard (course ouverte à partir de 16 ans).</p>
+
+                <form id="registrationForm" onsubmit="event.preventDefault(); document.getElementById('confirmationMsg').style.display='block'; this.scrollIntoView({behavior: 'smooth'});">
+
+                    <fieldset>
+                        <legend>1. Identité du participant</legend>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="civilite">Civilité *</label>
+                                <select id="civilite" name="civilite" required>
+                                    <option value="">Sélectionner...</option>
+                                    <option value="Mme">Madame</option>
+                                    <option value="M.">Monsieur</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="naissance">Date de naissance *</label>
+                                <input type="date" id="naissance" name="naissance" max="2011-02-07" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="nom">Nom *</label>
+                                <input type="text" id="nom" name="nom" placeholder="Ex : Rouichi" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="prenom">Prénom *</label>
+                                <input type="text" id="prenom" name="prenom" placeholder="Ex : Ambre" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Adresse e-mail *</label>
+                                <input type="email" id="email" name="email" placeholder="coureur@exemple.fr" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telephone">Téléphone mobile *</label>
+                                <input type="tel" id="telephone" name="telephone" placeholder="06 12 34 56 78" required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>2. Choix de la formule & Sas de départ</legend>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="formule">Formule d'inscription *</label>
+                                <select id="formule" name="formule" required>
+                                    <option value="etudiant">Tarif Étudiant (22 €)</option>
+                                    <option value="public" selected>Dossard Grand Public (34 €)</option>
+                                    <option value="solidaire">Dossard Solidaire (45 €)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="sas">Sas de départ souhaité *</label>
+                                <select id="sas" name="sas" required>
+                                    <option value="rouge">Sas Élite / Rouge (- de 38 min)</option>
+                                    <option value="orange">Sas Orange (38 à 43 min)</option>
+                                    <option value="jaune">Sas Jaune (43 à 48 min)</option>
+                                    <option value="bleu" selected>Sas Bleu (48 à 55 min)</option>
+                                    <option value="vert">Sas Vert Loisir (55 min et +)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="tshirt">Taille du T-shirt Finisher *</label>
+                                <select id="tshirt" name="tshirt" required>
+                                    <option value="XS">XS</option>
+                                    <option value="S">S</option>
+                                    <option value="M" selected>M</option>
+                                    <option value="L">L</option>
+                                    <option value="XL">XL</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="equipe">Nom d'équipe / Université / Entreprise (optionnel)</label>
+                                <input type="text" id="equipe" name="equipe" placeholder="Ex : STAPS Paris Nanterre">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>3. Justificatif sportif & Sécurité</legend>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="justificatif">Type de justificatif médical *</label>
+                                <select id="justificatif" name="justificatif" required>
+                                    <option value="pps">Attestation PPS (Parcours Prévention Santé FFA)</option>
+                                    <option value="licence">Licence FFA (Athlétisme) en cours de validité</option>
+                                    <option value="plus_tard">Je déposerai mon attestation PPS avant le 1er février 2027</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="numero_pps">Numéro de licence ou code PPS (si déjà disponible)</label>
+                                <input type="text" id="numero_pps" name="numero_pps" placeholder="Ex : PPS-2027-XXXX">
+                            </div>
+                            <div class="form-group">
+                                <label for="urgence_nom">Personne à contacter en cas d'urgence *</label>
+                                <input type="text" id="urgence_nom" name="urgence_nom" placeholder="Nom et Prénom" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="urgence_tel">Téléphone d'urgence *</label>
+                                <input type="tel" id="urgence_tel" name="urgence_tel" placeholder="06 00 00 00 00" required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" required>
+                            J'accepte le règlement officiel du <strong>10KM des Champs-Élysées 2027</strong> et je certifie l'exactitude des informations renseignées. *
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-red btn-submit">Valider ma pré-inscription pour le 7 février 2027</button>
+                </form>
+
+                <div id="confirmationMsg" class="confirmation-box" style="display: none;">
+                    <h3>Pré-inscription enregistrée</h3>
+                    <p>Merci. Votre demande de dossard pour le <strong>10KM des Champs-Élysées du 7 février 2027</strong> a bien été prise en compte. Un e-mail récapitulatif vient de vous être envoyé.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <p><strong>10KM des Champs-Élysées — 7 Février 2027</strong></p>
+                <p class="footer-slogan">« Venez courir sur la plus belle avenue du monde »</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Présentation</a>
+                <a href="evenement.html">La Course</a>
+                <a href="programme.html">Programme</a>
+                <a href="infos-pratiques.html">Infos Pratiques</a>
+                <a href="inscription.html">Inscription</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2027 - Projet événementiel réalisé par Ambre Rouichi • Master 2 STAPS MELS - Université Paris Nanterre</p>
+        </div>
+    </footer>
+
+</body>
+</html>
